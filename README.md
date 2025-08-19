@@ -1,0 +1,1 @@
+Este repositorio contiene un cuaderno de Jupyter que implementa un modelo de clasificación usando XGBoost, incluyendo preprocesamiento de datos, entrenamiento y evaluación. Permite cargar datos desde un CSV, codificar variables categóricas y generar métricas de desempeño como precisión, recall, F1-score, matriz de confusión y curva ROC.
